@@ -1,4 +1,3 @@
-## How-to convert images to webp
 - In order to keep chti.octo.com as small as possible, images must be in webp format and well sized.
 
 1. Install [cwebp](https://developers.google.com/speed/webp/download?hl=fr)
