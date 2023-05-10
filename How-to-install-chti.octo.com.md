@@ -1,5 +1,3 @@
-## How-to install chti.octo.com
-
 - **Ruby version : 3.1.4**
 - **Jekyll version : 3.9.3**
 
