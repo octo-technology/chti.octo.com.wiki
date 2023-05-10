@@ -1,5 +1,3 @@
-## How it works
-
 ### octo.chti is based upon Jekyll and host via github-pages
 
 ## Jekyll
