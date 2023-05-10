@@ -1,4 +1,3 @@
-## How-to run chti.octo.com locally
 ### With Jekyll on your laptop
 1. First, you must follow [install tutorial](https://github.com/octo-technology/chti.octo.com/tree/master/docs/how-to-install.md)
 2. Start Jekyll Server :
