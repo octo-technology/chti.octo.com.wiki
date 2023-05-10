@@ -1,6 +1,4 @@
-## How-to edit chti.octo.com
-
-Jekyll frameworks enabled you to edit data yaml files
+Jekyll frameworks enabled you to edit data in yaml files
  ### Add new people :
 - Edit [people.yml](https://github.com/octo-technology/chti.octo.com/blob/master/_data/people.yml)
 - copy-paste this template :
