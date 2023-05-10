@@ -1,10 +1,10 @@
 ![OCTO Chti](https://github.com/octo-technology/chti.octo.com/blob/master/brand.webp)
 
 ## Available how-to documentation :
-
-- [How-to install project](https://github.com/octo-technology/chti.octo.com/tree/master/docs/how-to-install.md)
-- [How-to run project locally](https://github.com/octo-technology/chti.octo.com/tree/master/docs/how-to-run-project.md)
-- [How-to edit static data](https://github.com/octo-technology/chti.octo.com/tree/master/docs/how-to-edit.md)
+- [How it works](https://github.com/octo-technology/chti.octo.com/wiki/how-it-works)
+- [How-to install project](https://github.com/octo-technology/chti.octo.com/wiki/how-to-install)
+- [How-to run project locally](https://github.com/octo-technology/chti.octo.com/wiki/how-to-run-project)
+- [How-to edit static data](https://github.com/octo-technology/chti.octo.com/wiki/how-to-edit)
 
 ## Explanations :
 
@@ -19,5 +19,5 @@ You don't need to modify html and css files to update data.
 ### Some decisions
 - Use webp format for images.
   In order to make static site as efficient as possible, you have to use the smallest images.
-- To help you do that you can follow [this tutorial](https://github.com/octo-technology/chti.octo.com/blob/master/docs/how-to-convert-images.md)
+- To help you do that you can follow [this tutorial](https://github.com/octo-technology/chti.octo.com/wiki/how-to-convert-images)
 
