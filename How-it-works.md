@@ -9,4 +9,5 @@ By default, [Jekyll is supported by GitHub Pages](https://docs.github.com/fr/pag
 ### Configuration and deployement
 chti.octo.com is configured directly in [repository settings](https://github.com/octo-technology/chti.octo.com/settings/pages)
 ![repository settings](repo-settings.webp)
+
 It's auto-deployed from master with internal [github action workflows](https://github.com/octo-technology/chti.octo.com/actions/workflows/pages/pages-build-deployment) (you don't have to create one)
